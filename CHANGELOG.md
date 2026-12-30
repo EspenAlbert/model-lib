@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.104.0 2026-12-30T11-05Z
+
+### Parse
+- New function `split_frontmatter`
+- New function `parse_frontmatter`
+- New class `FrontmatterSplit`
+
+
 ## 0.103.3 2026-10-05T06-35Z
 
 ### Other Changes

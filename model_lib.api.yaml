@@ -1,5 +1,5 @@
 pkg_import_name: model_lib
-version: 0.103.3
+version: 0.104.0
 groups:
 - name: __ROOT__
   symbols:
@@ -164,11 +164,6 @@ groups:
       return_type_imports: []
 - name: fields
   symbols:
-  - name: BaseModelT
-    module_path: pydantic_utils
-    docstring: ''
-    type: type_alias
-    alias_target: ~BaseModelT
   - name: UtcDatetime
     module_path: pydantic_utils
     docstring: ''
@@ -246,6 +241,62 @@ groups:
       return_type_imports: []
 - name: parse
   symbols:
+  - name: FrontmatterSplit
+    module_path: serialize.frontmatter
+    docstring: FrontmatterSplit(frontmatter, body)
+    line_number: 15
+    type: class
+    mro_bases:
+    - tuple
+    num_direct_bases: 1
+    init_signature:
+      parameters:
+      - name: self
+        kind: positional_only
+        type_imports: []
+      - name: args
+        kind: var_positional
+        type_imports: []
+      - name: kwargs
+        kind: var_keyword
+        type_imports: []
+      return_type_imports: []
+  - name: parse_frontmatter
+    module_path: serialize.frontmatter
+    docstring: The block parsed as `t`; None without a block. Invalid YAML or a failed validation raises.
+    line_number: 30
+    type: function
+    signature:
+      parameters:
+      - name: text
+        kind: positional_or_keyword
+        type_annotation: str
+        type_imports: []
+      - name: t
+        kind: positional_or_keyword
+        type_annotation: type[~T]
+        type_imports: []
+      return_annotation: ~T | None
+      return_type_imports: []
+  - name: split_frontmatter
+    module_path: serialize.frontmatter
+    docstring: 'The YAML block and the body after it, without the body''s leading blank lines.
+
+
+      A text without a complete block comes back unchanged as the body.
+
+      '
+    line_number: 20
+    type: function
+    signature:
+      parameters:
+      - name: text
+        kind: positional_or_keyword
+        type_annotation: str
+        type_imports: []
+      return_annotation: FrontmatterSplit
+      return_type_imports:
+      - model_lib.serialize.frontmatter.FrontmatterSplit
   - name: parse_dict
     module_path: serialize.parse
     docstring: ''
@@ -480,4 +531,4 @@ groups:
         kind: var_keyword
         type_imports: []
       return_type_imports: []
-dumped_at: 2026-10-05 06:35:49.083322+00:00
+dumped_at: 2026-12-30 11:05:32.593587+00:00

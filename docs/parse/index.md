@@ -99,7 +99,7 @@ def parse_payload(payload: object, format="json") -> dict | list: ...
 
 ### class: `FrontmatterSplit`
 - [source](../../model_lib/serialize/frontmatter.py#L15)
-> **Since:** unreleased
+> **Since:** 0.104.0
 
 ```python
 class FrontmatterSplit(tuple): ...
@@ -111,14 +111,14 @@ FrontmatterSplit(frontmatter, body)
 
 | Version | Change |
 |---------|--------|
-| unreleased | Made public |
+| 0.104.0 | Made public |
 <!-- === OK_EDIT: pkg-ext frontmattersplit_def === -->
 <!-- === DO_NOT_EDIT: pkg-ext parse_frontmatter_def === -->
 <a id="parse_frontmatter_def"></a>
 
 ### function: `parse_frontmatter`
 - [source](../../model_lib/serialize/frontmatter.py#L30)
-> **Since:** unreleased
+> **Since:** 0.104.0
 
 ```python
 def parse_frontmatter(text: str, t: type[~T]) -> ~T | None: ...
@@ -130,14 +130,14 @@ The block parsed as `t`; None without a block. Invalid YAML or a failed validati
 
 | Version | Change |
 |---------|--------|
-| unreleased | Made public |
+| 0.104.0 | Made public |
 <!-- === OK_EDIT: pkg-ext parse_frontmatter_def === -->
 <!-- === DO_NOT_EDIT: pkg-ext split_frontmatter_def === -->
 <a id="split_frontmatter_def"></a>
 
 ### function: `split_frontmatter`
 - [source](../../model_lib/serialize/frontmatter.py#L20)
-> **Since:** unreleased
+> **Since:** 0.104.0
 
 ```python
 def split_frontmatter(text: str) -> FrontmatterSplit: ...
@@ -151,5 +151,5 @@ A text without a complete block comes back unchanged as the body.
 
 | Version | Change |
 |---------|--------|
-| unreleased | Made public |
+| 0.104.0 | Made public |
 <!-- === OK_EDIT: pkg-ext split_frontmatter_def === -->
