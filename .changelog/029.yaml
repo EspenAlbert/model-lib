@@ -1,0 +1,25 @@
+name: parse
+ts: 2026-12-30 10:53:47.460475+00:00
+type: group_module
+module_path: serialize.frontmatter
+---
+name: split_frontmatter
+ts: 2026-12-30 10:53:47.461484+00:00
+type: make_public
+details: created in serialize/frontmatter.py
+full_path: serialize.frontmatter.split_frontmatter
+group: parse
+---
+name: parse_frontmatter
+ts: 2026-12-30 10:53:47.462439+00:00
+type: make_public
+details: created in serialize/frontmatter.py
+full_path: serialize.frontmatter.parse_frontmatter
+group: parse
+---
+name: FrontmatterSplit
+ts: 2026-12-30 10:53:47.464466+00:00
+type: make_public
+details: exposed in the function serialize.frontmatter.split_frontmatter
+full_path: serialize.frontmatter.FrontmatterSplit
+group: parse
