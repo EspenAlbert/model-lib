@@ -21,7 +21,6 @@ groups:
   owned_modules:
   - pydantic_utils
   owned_refs:
-  - pydantic_utils.BaseModelT
   - pydantic_utils.UtcDatetime
   - pydantic_utils.UtcDatetimeMs
   - pydantic_utils.copy_and_validate
@@ -30,8 +29,12 @@ groups:
   - pydantic_utils.field_names
 - name: parse
   owned_modules:
+  - serialize.frontmatter
   - serialize.parse
   owned_refs:
+  - serialize.frontmatter.FrontmatterSplit
+  - serialize.frontmatter.parse_frontmatter
+  - serialize.frontmatter.split_frontmatter
   - serialize.parse.parse_dict
   - serialize.parse.parse_list
   - serialize.parse.parse_model
